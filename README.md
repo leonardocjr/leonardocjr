@@ -4,15 +4,22 @@
 
 **[Ver o portfólio](https://leonardocjr.github.io/)** · [LinkedIn](https://www.linkedin.com/in/leonardo-cjr/)
 
-## O que eu construo
+## O que já construí e sustentei
 
-- **PapelZero:** plataforma de processos e documentos para governo, usada por mais de 1.500 servidores públicos todos os dias.
-- **Plataforma de Atendimento Inteligente:** central de WhatsApp com IA para governo.
-- **Pedbot:** plataforma multi-tenant com mais de 600 clientes ao mesmo tempo.
-- **IA conversacional para vendas e atendimento em farmácias:** +65% de conversão no WhatsApp.
+- **Governo:** plataforma de tramitação de processos e documentos, usada por mais de 1.500 servidores públicos todos os dias.
+- **Governo, com IA:** Plataforma de Atendimento Inteligente, uma central de WhatsApp para órgãos públicos.
+- **Saúde e varejo:** plataforma multi-tenant que conecta mais de 600 empresas do varejo farmacêutico.
+- **Saúde e varejo, com IA:** IA conversacional para vendas e atendimento em farmácias, com +65% de conversão no WhatsApp em testes A/B.
 - **ProdOps com Claude e outras IAs:** rotinas de produto, vídeos, apresentações e reports dinâmicos, com revisão humana.
 
-## Projetos abertos
+## Formação
+
+- Mestrando em Engenharia de Produção, UTFPR
+- Pós-graduação em Finanças, USP/Esalq (em andamento)
+- Mestre em Informática, Instituto Politécnico de Bragança, Portugal
+- Engenheiro de Computação, UTFPR
+
+## Estudos
 
 | Projeto | O que é |
 |---|---|
@@ -22,13 +29,6 @@
 | [Bioinformática](https://github.com/leonardocjr/ppgbioinfo) | Algoritmos da pesquisa com dados genéticos na UTFPR |
 | [Random Forest com MPI](https://github.com/leonardocjr/randomforest-acceleration-mpi) | Computação paralela em C |
 | [Pug Fofo](https://github.com/leonardocjr/pug-fofo) | Meu bot de conversa de 2019, antes dos modelos de linguagem |
-
-## Formação
-
-- Mestrando em Engenharia de Produção
-- Pós-graduação em Finanças, USP/Esalq (em andamento)
-- Mestre em Informática, Instituto Politécnico de Bragança, Portugal
-- Engenheiro de Computação, UTFPR
 
 ---
 
