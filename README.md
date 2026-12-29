@@ -24,7 +24,7 @@ Projetos com L’Oréal, Google, Afya e AES Brasil: **40% menos tempo** para int
 ## Formação
 
 - **Base técnica sólida.** Engenharia de Computação, UTFPR; Mestrado em Informática, Portugal; e [CSPO, Scrum Alliance](https://bcert.me/sqbhwakwp). Ênfase em engenharia de dados, machine learning e IA
-- **MBA em Finanças, USP/Esalq, em andamento.** Conecta produto e finanças para mostrar o valor real e o propósito de cada inovação
+- **MBA em Finanças, USP/Esalq, em andamento.** Conecta produto e finanças: liga cada iniciativa de inovação ao fluxo de caixa real e ao ROI, para mostrar valor e propósito
 - **Mestrado em Engenharia de Produção, UTFPR, em andamento.** Minha tese para 2027: em um mundo onde a IA faz por você, decidir ainda é importante
 
 Pesquisa publicada: [IEEE, 2026](https://ieeexplore.ieee.org/document/11762876) · [Springer Nature, 2025](https://doi.org/10.1007/978-3-032-00137-5_15)
