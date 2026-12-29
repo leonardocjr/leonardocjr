@@ -1,23 +1,30 @@
 # Leonardo Canuto
 
-**Product builder.** Engenheiro de computação que lidera produtos digitais, com e sem IA, para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.
+**Líder de Produto | Product Manager.** Engenheiro de computação que lidera produtos digitais e de IA para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.
 
-**[Ver o portfólio](https://leonardocjr.github.io/)** · [LinkedIn](https://www.linkedin.com/in/leonardo-cjr/)
+**[Ver a apresentação](https://leonardocjr.github.io/)** · [Resumo em PDF](https://leonardocjr.github.io/leonardo-canuto-resumo.pdf) · [LinkedIn](https://www.linkedin.com/in/leonardo-cjr/)
 
-## O que já construí e sustentei
+## O que entreguei liderando produtos
 
-- **Governo:** plataforma de tramitação de processos e documentos, usada por mais de 1.500 servidores públicos todos os dias.
-- **Governo, com IA:** Plataforma de Atendimento Inteligente, uma central de WhatsApp para órgãos públicos.
-- **Saúde e varejo:** plataforma multi-tenant que conecta mais de 600 empresas do varejo farmacêutico.
-- **Saúde e varejo, com IA:** IA conversacional para vendas e atendimento em farmácias, com +65% de conversão no WhatsApp em testes A/B.
-- **ProdOps com Claude e outras IAs:** rotinas de produto, vídeos, apresentações e reports dinâmicos, com revisão humana.
+| Nicho | Resultado |
+|---|---|
+| Governo | **+1.500** servidores públicos usam todos os dias a plataforma de tramitação de processos |
+| Governo | **R$ 25 milhões por ano** em contratos mantidos e renovados com a minha contribuição |
+| Governo | **5 dias para 1** na implantação de um produto em um órgão |
+| Governo | **6 h para 30 min** na busca em um processo de 1.700 páginas, com IA (caso relatado por cliente) |
+| Saúde e varejo | **+600** farmácias conectadas em uma plataforma multi-tenant |
+| Saúde e varejo | **+65%** de conversão em vendas no WhatsApp: IA conversacional otimizada via teste A/B, frente ao bot de triagem |
 
-## Formação
+## Bagagem de consultoria
 
-- Mestrando em Engenharia de Produção, UTFPR
-- Pós-graduação em Finanças, USP/Esalq (em andamento)
-- Mestre em Informática, Instituto Politécnico de Bragança, Portugal
-- Engenheiro de Computação, UTFPR
+Projetos com L’Oréal, Google, Afya e AES Brasil: **40% menos tempo** para integrar novos colaboradores (L’Oréal) e **30% menos tempo** da ideia ao piloto (BIX Tech + Google).
+
+## Formação e pesquisa
+
+- **Engenharia de Computação, UTFPR.** Bioinformática: [IA para classificar câncer de mama](https://doi.org/10.1007/978-3-032-00137-5_15), Springer Nature, 2025
+- **Mestrado em Informática, Bragança, Portugal.** [Desempenho do DuckDB por formato de arquivo](https://ieeexplore.ieee.org/document/11762876), IEEE, 2026, e Best Paper Award na BigDaCi 2026
+- **MBA em Finanças, USP/Esalq, em andamento.** Conecta produto e finanças para mostrar o valor real de cada inovação
+- **Mestrado em Engenharia de Produção, UTFPR, em andamento.** Minha tese para 2027: em um mundo onde a IA faz por você, decidir ainda é importante
 
 ## Estudos
 
@@ -28,8 +35,7 @@
 | [Detecção de glaucoma](https://github.com/leonardocjr/glaucoma-detection) | Classificação de imagens de retina com explicação do resultado |
 | [Bioinformática](https://github.com/leonardocjr/ppgbioinfo) | Algoritmos da pesquisa com dados genéticos na UTFPR |
 | [Random Forest com MPI](https://github.com/leonardocjr/randomforest-acceleration-mpi) | Computação paralela em C |
-| [Pug Fofo](https://github.com/leonardocjr/pug-fofo) | Meu bot de conversa de 2019, antes dos modelos de linguagem |
 
 ---
 
-**In English:** product builder and computer engineer leading digital products, with and without AI, for government, healthcare and large companies. MSc in Informatics, now researching how AI changes product and investment decisions. [Portfolio (in Portuguese)](https://leonardocjr.github.io/).
+**In English:** product manager and computer engineer leading digital and AI products for government, healthcare and large companies. MSc in Informatics (Portugal). My 2027 research: in a world where AI does the work, deciding still matters. [Portfolio (in Portuguese)](https://leonardocjr.github.io/).
