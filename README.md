@@ -2,7 +2,7 @@
 
 **Líder de Produto e Inovação | Product Manager.** Engenheiro de computação que lidera produtos digitais e de IA para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.
 
-No governo, lidero dois produtos: a **plataforma de tramitação eletrônica de processos**, usada por PROCON/MS, SANESUL, Secretaria de Educação e Secretaria da Fazenda de Mato Grosso do Sul, e a **Plataforma de Atendimento Inteligente**, que levei ao WhatsApp, da descoberta à implantação no primeiro órgão.
+No governo, lidero dois produtos: a **plataforma de tramitação eletrônica de processos**, usada por PROCON/MS, SANESUL, Secretaria de Educação e Secretaria da Fazenda de Mato Grosso do Sul, e a **Plataforma de Atendimento Inteligente**, que levei ao WhatsApp, da descoberta à implantação nos primeiros órgãos: Secretaria da Educação, Secretaria da Fazenda e Agência de Habitação Popular do Estado de Mato Grosso do Sul.
 
 **[Ver a apresentação](https://leonardocjr.github.io/)** · [Resumo em PDF](https://leonardocjr.github.io/leonardo-canuto-resumo.pdf) · [LinkedIn](https://www.linkedin.com/in/leonardo-cjr/)
 
@@ -12,10 +12,10 @@ No governo, lidero dois produtos: a **plataforma de tramitação eletrônica de 
 |---|---|
 | Governo | **+1.500** servidores públicos usam todos os dias a plataforma de tramitação eletrônica de processos |
 | Governo | **+R$ 25 milhões por ano** em contratos mantidos e renovados sob minha gestão |
-| Governo | **5 dias para 1** na implantação do produto em um novo órgão |
+| Governo | **5 dias para 1** na implantação do produto em um novo setor |
 | Governo | **6 h para 30 min** na busca em um processo com +1.500 páginas, com IA (caso relatado por cliente) |
 | Saúde e varejo | **+600** farmácias conectadas em uma plataforma multi-tenant |
-| Saúde e varejo | **+65%** de pedidos convertidos no WhatsApp: fluxo de IA, testado em A/B, frente ao fluxo de triagem. Ganhos incrementais, corrigindo a etapa em que o cliente parava |
+| Saúde e varejo | **+65%** de pedidos convertidos pelo WhatsApp totalmente autônomo: fluxo de IA, testado em A/B, frente ao fluxo de triagem. Ganhos incrementais, corrigindo a etapa em que o cliente parava |
 
 ## Bagagem de consultoria
 
