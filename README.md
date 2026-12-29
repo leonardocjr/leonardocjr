@@ -2,6 +2,8 @@
 
 **Líder de Produto | Product Manager.** Engenheiro de computação que lidera produtos digitais e de IA para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.
 
+Hoje lidero a frente de **IA no governo**, começando pelo canal do WhatsApp: atendimento ao cidadão com conteúdo oficial e passagem para uma pessoa quando é preciso decidir.
+
 **[Ver a apresentação](https://leonardocjr.github.io/)** · [Resumo em PDF](https://leonardocjr.github.io/leonardo-canuto-resumo.pdf) · [LinkedIn](https://www.linkedin.com/in/leonardo-cjr/)
 
 ## O que entreguei liderando produtos
@@ -19,12 +21,13 @@
 
 Projetos com L’Oréal, Google, Afya e AES Brasil: **40% menos tempo** para integrar novos colaboradores (L’Oréal) e **30% menos tempo** da ideia ao piloto (BIX Tech + Google).
 
-## Formação e pesquisa
+## Formação
 
-- **Engenharia de Computação, UTFPR.** Bioinformática: [IA para classificar câncer de mama](https://doi.org/10.1007/978-3-032-00137-5_15), Springer Nature, 2025
-- **Mestrado em Informática, Bragança, Portugal.** [Desempenho do DuckDB por formato de arquivo](https://ieeexplore.ieee.org/document/11762876), IEEE, 2026, e Best Paper Award na BigDaCi 2026
-- **MBA em Finanças, USP/Esalq, em andamento.** Conecta produto e finanças para mostrar o valor real de cada inovação
+- **Base técnica sólida.** Engenharia de Computação, UTFPR; Mestrado em Informática, Portugal; e [CSPO, Scrum Alliance](https://bcert.me/sqbhwakwp). Ênfase em engenharia de dados, machine learning e IA
+- **MBA em Finanças, USP/Esalq, em andamento.** Conecta produto e finanças para mostrar o valor real e o propósito de cada inovação
 - **Mestrado em Engenharia de Produção, UTFPR, em andamento.** Minha tese para 2027: em um mundo onde a IA faz por você, decidir ainda é importante
+
+Pesquisa publicada: [IEEE, 2026](https://ieeexplore.ieee.org/document/11762876) · [Springer Nature, 2025](https://doi.org/10.1007/978-3-032-00137-5_15)
 
 ## Estudos
 
