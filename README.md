@@ -23,7 +23,7 @@ Projetos com L’Oréal, Google, Afya e AES Brasil: **40% menos tempo** para int
 
 ## Formação
 
-- **Base técnica sólida.** Engenharia de Computação, UTFPR; Mestrado em Informática, Portugal; e [CSPO, Scrum Alliance](https://bcert.me/sqbhwakwp). Ênfase em engenharia de dados, machine learning e IA
+- **Base técnica sólida.** Engenharia de Computação, UTFPR; Mestrado em Informática, Portugal; e [CSPO, Scrum Alliance](https://bcert.me/sqbhwakwp). Entendo a engenharia do produto, dos dados à IA, e levo essa visão técnica para o negócio. Falo a língua do engenheiro e a de quem decide
 - **MBA em Finanças, USP/Esalq, em andamento.** Conecta produto e finanças: liga cada iniciativa de inovação ao fluxo de caixa real e ao ROI, para mostrar valor e propósito
 - **Mestrado em Engenharia de Produção, UTFPR, em andamento.** Minha tese para 2027: em um mundo onde a IA faz por você, decidir ainda é importante
 
