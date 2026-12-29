@@ -1,21 +1,21 @@
 # Leonardo Canuto
 
-**Líder de Produto | Product Manager.** Engenheiro de computação que lidera produtos digitais e de IA para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.
+**Líder de Produto e Inovação | Product Manager.** Engenheiro de computação que lidera produtos digitais e de IA para governo, saúde e grandes empresas. Vou da decisão executiva ao detalhe da entrega.
 
-Hoje lidero a frente de **IA no governo**, começando pelo canal do WhatsApp: atendimento ao cidadão com conteúdo oficial e passagem para uma pessoa quando é preciso decidir.
+No governo, lidero dois produtos: a **plataforma de tramitação eletrônica de processos**, usada por PROCON/MS, SANESUL, Secretaria de Educação e Secretaria da Fazenda de Mato Grosso do Sul, e a **Plataforma de Atendimento Inteligente**, que levei ao WhatsApp, da descoberta à implantação no primeiro órgão.
 
 **[Ver a apresentação](https://leonardocjr.github.io/)** · [Resumo em PDF](https://leonardocjr.github.io/leonardo-canuto-resumo.pdf) · [LinkedIn](https://www.linkedin.com/in/leonardo-cjr/)
 
-## O que entreguei liderando produtos
+## O que entreguei liderando produto e inovação
 
 | Nicho | Resultado |
 |---|---|
-| Governo | **+1.500** servidores públicos usam todos os dias a plataforma de tramitação de processos |
-| Governo | **R$ 25 milhões por ano** em contratos mantidos e renovados com a minha contribuição |
-| Governo | **5 dias para 1** na implantação de um produto em um órgão |
-| Governo | **6 h para 30 min** na busca em um processo de 1.700 páginas, com IA (caso relatado por cliente) |
+| Governo | **+1.500** servidores públicos usam todos os dias a plataforma de tramitação eletrônica de processos |
+| Governo | **+R$ 25 milhões por ano** em contratos mantidos e renovados sob minha gestão |
+| Governo | **5 dias para 1** na implantação do produto em um novo órgão |
+| Governo | **6 h para 30 min** na busca em um processo com +1.500 páginas, com IA (caso relatado por cliente) |
 | Saúde e varejo | **+600** farmácias conectadas em uma plataforma multi-tenant |
-| Saúde e varejo | **+65%** de conversão em vendas no WhatsApp: IA conversacional otimizada via teste A/B, frente ao bot de triagem |
+| Saúde e varejo | **+65%** de pedidos convertidos no WhatsApp: fluxo de IA, testado em A/B, frente ao fluxo de triagem. Ganhos incrementais, corrigindo a etapa em que o cliente parava |
 
 ## Bagagem de consultoria
 
@@ -41,4 +41,4 @@ Pesquisa publicada: [IEEE, 2026](https://ieeexplore.ieee.org/document/11762876) 
 
 ---
 
-**In English:** product manager and computer engineer leading digital and AI products for government, healthcare and large companies. MSc in Informatics (Portugal). My 2027 research: in a world where AI does the work, deciding still matters. [Portfolio (in Portuguese)](https://leonardocjr.github.io/).
+**In English:** product and innovation leader, product manager and computer engineer leading digital and AI products for government, healthcare and large companies. MSc in Informatics (Portugal). My 2027 research: in a world where AI does the work, deciding still matters. [Portfolio (in Portuguese)](https://leonardocjr.github.io/).
